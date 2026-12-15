@@ -1,0 +1,17 @@
+{
+  "device": "IOS-XE-Target-Router",
+  "interfaces": {
+    "GigabitEthernet1": {
+      "description": "MANAGEMENT-UPLINK",
+      "enabled": true,
+      "ip_address": "10.10.20.48",
+      "netmask": "255.255.255.0"
+    },
+    "Loopback0": {
+      "description": "ROUTER-ID-LOOPBACK",
+      "enabled": true,
+      "ip_address": "192.168.255.1",
+      "netmask": "255.255.255.255"
+    }
+  }
+}
